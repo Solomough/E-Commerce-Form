@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>E-Commerce Website Project Intake</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      text-align: center;
+      color: #111;
+    }
+
+    p.intro {
+      text-align: center;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 6px;
+      color: #222;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    button {
+      width: 100%;
+      background: #0b5ed7;
+      color: #fff;
+      border: none;
+      padding: 15px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #094bb5;
+    }
+
+    .footer-note {
+      margin-top: 20px;
+      font-size: 13px;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>E-Commerce Website Project Form</h1>
+    <p class="intro">
+      Please fill this form carefully.  
+      Once submitted, your responses will be sent directly to WhatsApp for project kickoff.
+    </p>
+
+    <form id="projectForm">
+
+      <!-- Brand -->
+      <div class="form-group">
+        <label>1. Brand Name</label>
+        <input type="text" id="brandName" required>
+      </div>
+
+      <div class="form-group">
+        <label>2. Logo (describe or link)</label>
+        <input type="text" id="logo">
+      </div>
+
+      <div class="form-group">
+        <label>3. Brand Vision</label>
+        <textarea id="vision"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>4. Brand Mission</label>
+        <textarea id="mission"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>5. Preferred Brand Style / Colors</label>
+        <input type="text" id="brandStyle">
+      </div>
+
+      <div class="form-group">
+        <label>6. Target Audience</label>
+        <input type="text" id="audience">
+      </div>
+
+      <!-- Contact -->
+      <div class="form-group">
+        <label>7. WhatsApp Business Number</label>
+        <input type="text" id="whatsapp">
+      </div>
+
+      <div class="form-group">
+        <label>8. Business Email</label>
+        <input type="email" id="email">
+      </div>
+
+      <div class="form-group">
+        <label>9. Social Media Links</label>
+        <textarea id="socials"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>10. Display Instagram Feed on Website?</label>
+        <select id="instagramFeed">
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <!-- Products -->
+      <div class="form-group">
+        <label>11. Types of Clothing Sold</label>
+        <textarea id="clothingTypes"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>12. Product Collections (if any)</label>
+        <textarea id="collections"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>13. Will you provide product images, prices & descriptions?</label>
+        <select id="productAssets">
+          <option>Yes</option>
+          <option>No (Need assistance)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>14. Sizes & Colors Selection?</label>
+        <select id="sizesColors">
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>15. Custom-Made Designs Available?</label>
+        <select id="customDesign">
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <!-- Customization -->
+      <div class="form-group">
+        <label>16. Customization Options (notes, uploads, etc.)</label>
+        <textarea id="customOptions"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>17. WhatsApp Checkout Only?</label>
+        <select id="checkout">
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>18. Auto-filled WhatsApp Order Details?</label>
+        <select id="prefilled">
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <!-- Delivery -->
+      <div class="form-group">
+        <label>19. Delivery Coverage</label>
+        <input type="text" id="delivery">
+      </div>
+
+      <div class="form-group">
+        <label>20. Delivery Fee Handling</label>
+        <input type="text" id="deliveryFee">
+      </div>
+
+      <div class="form-group">
+        <label>21. Payment Method</label>
+        <input type="text" id="payment">
+      </div>
+
+      <div class="form-group">
+        <label>22. Return / Refund Policy (or request creation)</label>
+        <textarea id="policy"></textarea>
+      </div>
+
+      <!-- Pages & Timeline -->
+      <div class="form-group">
+        <label>23. Pages Required</label>
+        <textarea id="pages"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>24. Need Admin Panel Access?</label>
+        <select id="adminPanel">
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>25. Preferred Launch Timeline</label>
+        <input type="text" id="timeline">
+      </div>
+
+      <button type="submit">Submit & Continue on WhatsApp</button>
+    </form>
+
+    <div class="footer-note">
+      This form helps us deliver a professional, high-quality website experience.
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("projectForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      let message = `
+E-COMMERCE WEBSITE PROJECT DETAILS
+
+Brand Name: ${brandName.value}
+Logo: ${logo.value}
+Vision: ${vision.value}
+Mission: ${mission.value}
+Brand Style: ${brandStyle.value}
+Target Audience: ${audience.value}
+
+WhatsApp: ${whatsapp.value}
+Email: ${email.value}
+Social Links: ${socials.value}
+Instagram Feed: ${instagramFeed.value}
+
+Clothing Types: ${clothingTypes.value}
+Collections: ${collections.value}
+Product Assets: ${productAssets.value}
+Sizes & Colors: ${sizesColors.value}
+Custom Designs: ${customDesign.value}
+
+Customization Options: ${customOptions.value}
+WhatsApp Checkout Only: ${checkout.value}
+Prefilled Orders: ${prefilled.value}
+
+Delivery Coverage: ${delivery.value}
+Delivery Fee: ${deliveryFee.value}
+Payment Method: ${payment.value}
+Policies: ${policy.value}
+
+Pages Required: ${pages.value}
+Admin Panel: ${adminPanel.value}
+Timeline: ${timeline.value}
+      `;
+
+      let encodedMessage = encodeURIComponent(message);
+      let whatsappURL = `https://wa.me/2347076560169?text=${encodedMessage}`;
+
+      window.open(whatsappURL, "_blank");
+    });
+  </script>
+
+</body>
+</html>
